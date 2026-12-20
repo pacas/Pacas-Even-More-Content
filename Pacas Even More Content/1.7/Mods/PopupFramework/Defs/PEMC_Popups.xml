@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+    <PopupFramework.PopupDef>
+        <defName>PEMC_ThermalShock</defName>
+        <title>Thermal shock</title>
+        <description>Sharp hits on flesh build up burns or frost. Fire causes pain and cauterises wounds. Frost slows movement, impairs manipulation and chills the victim.\n\nAt 40% buildup, strike with the opposite element. The shock deals 10 blunt damage and stuns for 1.5 seconds. It consumes 40 percentage points of the old effect and half of the new hit’s buildup.\n\nTry the frost dagger followed by the greatsword.</description>
+        <iconPath>Things/Weapons/Melee/PEMC_Frost_Dagger</iconPath>
+        <dimensions>(660, 440)</dimensions>
+        <orientationStyle>Center</orientationStyle>
+        <closeable>true</closeable>
+        <oneTime>true</oneTime>
+        <saveToClient>true</saveToClient>
+        <trigger>None</trigger>
+    </PopupFramework.PopupDef>
+    <PopupFramework.PopupDef>
+        <defName>PEMC_GymLords</defName>
+        <title>Gym Lords</title>
+        <description>Each round lasts seven days, counted from the start of the game. Switching to Gym Lords in the middle of a round puts you straight into the current day.\n\nDays 1–3 belong to Billy. He runs events on a schedule, so use the quiet stretches to prepare.\n\nOn days 4–6, Van takes over. Events come at random, and a threat can hit with up to three times its usual strength.\n\nOn day 7, both step into the ring. Billy keeps his schedule while Van rolls for events more often. Survive the day and Billy starts the next round. Quests and diseases can appear all week.</description>
+        <iconPath>Storytellers/GymTiny</iconPath>
+        <dimensions>(680, 540)</dimensions>
+        <orientationStyle>Center</orientationStyle>
+        <closeable>true</closeable>
+        <oneTime>true</oneTime>
+        <saveToClient>true</saveToClient>
+        <trigger>None</trigger>
+    </PopupFramework.PopupDef>
+</Defs>

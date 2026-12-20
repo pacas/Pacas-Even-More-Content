@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+    <RecipeDef Name="AncientStonesRecipeBase" Abstract="True">
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>CutStone</effectWorking>
+        <soundWorking>Recipe_MakeStoneBlocks</soundWorking>
+        <recipeUsers>
+            <li>TableStonecutter</li>
+            <li>TableSculpting</li>
+        </recipeUsers>
+        <skillRequirements>
+            <Artistic>10</Artistic>
+        </skillRequirements>
+        <workSkill>Artistic</workSkill>
+        <workSkillLearnFactor>0.8</workSkillLearnFactor>
+        <researchPrerequisite>Stones_C1</researchPrerequisite>
+    </RecipeDef>
+    <RecipeDef ParentName="AncientStonesRecipeBase">
+        <defName>CreateBigGlowstone</defName>
+        <label>grow a large glowstone crystal</label>
+        <description>Grow a large glowstone crystal.</description>
+        <jobString>Growing a crystal.</jobString>
+        <workAmount>40000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Glowstone</li>
+                    </thingDefs>
+                </filter>
+                <count>200</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Rubber</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+        </ingredients>
+        <products>
+            <BigGlowstoneCrystalTrophy>1</BigGlowstoneCrystalTrophy>
+        </products>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Glowstone</li>
+                <li>Rubber</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+    </RecipeDef>
+    <RecipeDef ParentName="AncientStonesRecipeBase">
+        <defName>CreateBigColdstone</defName>
+        <label>grow a large coldstone crystal</label>
+        <description>Grow a large coldstone crystal.</description>
+        <jobString>Growing a crystal.</jobString>
+        <workAmount>40000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Coldstone</li>
+                    </thingDefs>
+                </filter>
+                <count>200</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Rubber</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+        </ingredients>
+        <products>
+            <BigColdstoneCrystalTrophy>1</BigColdstoneCrystalTrophy>
+        </products>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Coldstone</li>
+                <li>Rubber</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+    </RecipeDef>
+    <RecipeDef ParentName="AncientStonesRecipeBase">
+        <defName>CreateBigQuartz</defName>
+        <label>grow a large quartz crystal</label>
+        <description>Grow a large quartz crystal.</description>
+        <jobString>Growing a crystal.</jobString>
+        <workAmount>40000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>RoughGem</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Rubber</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+        </ingredients>
+        <products>
+            <BigQuartzCrystalTrophy>1</BigQuartzCrystalTrophy>
+        </products>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>RoughGem</li>
+                <li>Rubber</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Artistic>12</Artistic>
+        </skillRequirements>
+    </RecipeDef>
+    <RecipeDef ParentName="AncientStonesRecipeBase">
+        <defName>CreateBigAmethyst</defName>
+        <label>grow a large amethyst crystal</label>
+        <description>Grow a large amethyst crystal.</description>
+        <jobString>Growing a crystal.</jobString>
+        <workAmount>40000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>RoughUltrahardGem</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Rubber</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+        </ingredients>
+        <products>
+            <BigAmethystCrystalTrophy>1</BigAmethystCrystalTrophy>
+        </products>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>RoughUltrahardGem</li>
+                <li>Rubber</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Artistic>15</Artistic>
+        </skillRequirements>
+    </RecipeDef>
+    <RecipeDef ParentName="AncientStonesRecipeBase">
+        <defName>CreateMediumFossil</defName>
+        <label>reconstruct a medium fossil</label>
+        <description>Reconstruct a medium fossil.</description>
+        <jobString>Reconstructing a fossil.</jobString>
+        <workAmount>5000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>SmallFossil</li>
+                    </thingDefs>
+                </filter>
+                <count>12</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Rubber</li>
+                    </thingDefs>
+                </filter>
+                <count>10</count>
+            </li>
+        </ingredients>
+        <products>
+            <MediumFossilTrophy>1</MediumFossilTrophy>
+        </products>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>SmallFossil</li>
+                <li>Rubber</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Artistic>8</Artistic>
+        </skillRequirements>
+    </RecipeDef>
+    <RecipeDef ParentName="AncientStonesRecipeBase">
+        <defName>CreateBigFossil</defName>
+        <label>reconstruct a large fossil</label>
+        <description>Reconstruct a large fossil.</description>
+        <jobString>Reconstructing a fossil.</jobString>
+        <workAmount>40000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>SmallFossil</li>
+                    </thingDefs>
+                </filter>
+                <count>50</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Rubber</li>
+                    </thingDefs>
+                </filter>
+                <count>40</count>
+            </li>
+        </ingredients>
+        <products>
+            <LargeFossilTrophy>1</LargeFossilTrophy>
+        </products>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>SmallFossil</li>
+                <li>Rubber</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+    </RecipeDef>
+</Defs>

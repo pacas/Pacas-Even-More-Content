@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <RoughMakeLivingFrostPowder.label>раздробить сердце кирина</RoughMakeLivingFrostPowder.label>
+    <RoughMakeLivingFrostPowder.description>Раздробить сердце кирина. Выход — 12 ед. порошка.</RoughMakeLivingFrostPowder.description>
+    <RoughMakeLivingFrostPowder.jobString>Раздробить сердце кирина.</RoughMakeLivingFrostPowder.jobString>
+    <StabilizeMakeLivingFrostPowder.label>стабилизировать сердце кирина</StabilizeMakeLivingFrostPowder.label>
+    <StabilizeMakeLivingFrostPowder.description>Стабилизировать сердце кирина. Выход — 28 ед. порошка.</StabilizeMakeLivingFrostPowder.description>
+    <StabilizeMakeLivingFrostPowder.jobString>Стабилизировать сердце кирина.</StabilizeMakeLivingFrostPowder.jobString>
+    <RoughMakeLivingFirePowder.label>раздробить сердце феникса</RoughMakeLivingFirePowder.label>
+    <RoughMakeLivingFirePowder.description>Раздробить сердце феникса. Выход — 12 ед. порошка.</RoughMakeLivingFirePowder.description>
+    <RoughMakeLivingFirePowder.jobString>Раздробить сердце феникса.</RoughMakeLivingFirePowder.jobString>
+    <StabilizeMakeLivingFirePowder.label>стабилизировать сердце феникса</StabilizeMakeLivingFirePowder.label>
+    <StabilizeMakeLivingFirePowder.description>Стабилизировать сердце феникса. Выход — 28 ед. порошка.</StabilizeMakeLivingFirePowder.description>
+    <StabilizeMakeLivingFirePowder.jobString>Стабилизировать сердце феникса.</StabilizeMakeLivingFirePowder.jobString>
+</LanguageData>

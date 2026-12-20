@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/ThingDef[defName="PEMC_FlameGreatSword" or defName="PEMC_FlameKatana" or defName="PEMC_FlameSpear" or defName="PEMC_FrostGreataxe" or defName="PEMC_FrostDagger" or defName="PEMC_FrostRapier"]</xpath>
+        <value>
+            <li Class="PopupFramework.ShowPopupExtension">
+                <popupDef>PEMC_ThermalShock</popupDef>
+                <tickDelay>0</tickDelay>
+            </li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/StorytellerDef[defName="PEMC_Gym"]</xpath>
+        <value>
+            <li Class="PopupFramework.ShowPopupExtension">
+                <popupDef>PEMC_GymLords</popupDef>
+                <tickDelay>0</tickDelay>
+            </li>
+        </value>
+    </Operation>
+</Patch>

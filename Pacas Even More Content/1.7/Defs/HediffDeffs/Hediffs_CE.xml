@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+    <!-- Действие смазки -->
+    <HediffDef>
+        <defName>LubricantSoaked</defName>
+        <label>Liquid lubricant</label>
+        <description>Soaked in liquid lubricant</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <comps>
+            <li Class="HediffCompProperties_SeverityPerDay">
+                <severityPerDay>-12</severityPerDay>
+            </li>
+            <!--<li Class="CombatExtended.HediffCompProperties_Prometheum" />-->
+            <li Class="HediffCompProperties_DisappearsOnDeath" />
+        </comps>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <label>minor</label>
+                <statOffsets>
+                    <Flammability>0.4</Flammability>
+                    <MoveSpeed>-0.2</MoveSpeed>
+                    <MeleeDodgeChance>0.025</MeleeDodgeChance>
+                </statOffsets>
+                <capMods>
+                    <li>
+                        <capacity>Moving</capacity>
+                        <offset>-0.03</offset>
+                    </li>
+                </capMods>
+            </li>
+            <li>
+                <minSeverity>0.40</minSeverity>
+                <label>dripping</label>
+                <statOffsets>
+                    <Flammability>0.8</Flammability>
+                    <MoveSpeed>-0.3</MoveSpeed>
+                    <MeleeDodgeChance>0.05</MeleeDodgeChance>
+                </statOffsets>
+                <capMods>
+                    <li>
+                        <capacity>Moving</capacity>
+                        <offset>-0.06</offset>
+                    </li>
+                </capMods>
+            </li>
+            <li>
+                <minSeverity>0.6</minSeverity>
+                <label>soaked</label>
+                <statOffsets>
+                    <Flammability>1.2</Flammability>
+                    <MoveSpeed>-0.4</MoveSpeed>
+                    <MeleeDodgeChance>0.075</MeleeDodgeChance>
+                </statOffsets>
+                <capMods>
+                    <li>
+                        <capacity>Moving</capacity>
+                        <offset>-0.09</offset>
+                    </li>
+                </capMods>
+            </li>
+            <li>
+                <minSeverity>0.8</minSeverity>
+                <label>drenched</label>
+                <statOffsets>
+                    <Flammability>1.5</Flammability>
+                    <MoveSpeed>-0.5</MoveSpeed>
+                    <MeleeDodgeChance>0.1</MeleeDodgeChance>
+                </statOffsets>
+                <capMods>
+                    <li>
+                        <capacity>Moving</capacity>
+                        <offset>-0.12</offset>
+                    </li>
+                </capMods>
+            </li>
+        </stages>
+        <maxSeverity>1</maxSeverity>
+    </HediffDef>
+</Defs>

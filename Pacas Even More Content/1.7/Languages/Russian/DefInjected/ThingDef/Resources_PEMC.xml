@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <LivingFrostPowder.label>морозный порошок</LivingFrostPowder.label>
+    <LivingFrostPowder.description>Измельчённое сердце кирина. Порошок сохраняет силу стихии бессрочно и не излучает ауру.</LivingFrostPowder.description>
+    <LivingFirePowder.label>пламенный порошок</LivingFirePowder.label>
+    <LivingFirePowder.description>Измельчённое сердце феникса. Порошок сохраняет силу стихии бессрочно и не излучает ауру.</LivingFirePowder.description>
+    <RawCocorn.label>гигаруза</RawCocorn.label>
+    <RawCocorn.description>Сырая гигаруза.</RawCocorn.description>
+</LanguageData>

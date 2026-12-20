@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Hightech"]/defNames</xpath>
+        <value>
+            <li>PEMC_GMOCentrifuge</li>
+        </value>
+    </Operation>
+</Patch>
