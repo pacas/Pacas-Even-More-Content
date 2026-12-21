@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/StatDef[defName="DoorOpenSpeed"][not(parts)]</xpath>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/StatDef[defName="DoorOpenSpeed"][not(parts)]</xpath>
+            <value>
+                <parts />
+            </value>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/StatDef[defName="DoorOpenSpeed"]/parts[not(li[@Class="PEMC.OilSpeed"])]</xpath>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/StatDef[defName="DoorOpenSpeed"]/parts[not(li[@Class="PEMC.OilSpeed"])]</xpath>
+            <value>
+                <li Class="PEMC.OilSpeed" />
+            </value>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/StatDef[defName="GeneralLaborSpeed" or defName="SmoothingSpeed" or defName="MedicalTendQuality" or defName="StonecuttingSpeed" or defName="ElectronicCraftingSpeed" or defName="SmeltingSpeed" or defName="MedicalTendSpeed" or defName="ButcheryMechanoidSpeed" or defName="ArrestSuccessChance" or defName="ResearchSpeed" or defName="SmithingSpeed" or defName="ConstructSuccessChance"][not(parts)]</xpath>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/StatDef[defName="GeneralLaborSpeed" or defName="SmoothingSpeed" or defName="MedicalTendQuality" or defName="StonecuttingSpeed" or defName="ElectronicCraftingSpeed" or defName="SmeltingSpeed" or defName="MedicalTendSpeed" or defName="ButcheryMechanoidSpeed" or defName="ArrestSuccessChance" or defName="ResearchSpeed" or defName="SmithingSpeed" or defName="ConstructSuccessChance"][not(parts)]</xpath>
+            <value>
+                <parts />
+            </value>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/StatDef[defName="GeneralLaborSpeed" or defName="SmoothingSpeed" or defName="MedicalTendQuality" or defName="StonecuttingSpeed" or defName="ElectronicCraftingSpeed" or defName="SmeltingSpeed" or defName="MedicalTendSpeed" or defName="ButcheryMechanoidSpeed" or defName="ArrestSuccessChance" or defName="ResearchSpeed" or defName="SmithingSpeed" or defName="ConstructSuccessChance"]/parts[not(li[@Class="SurvivalToolsLite.StatPart_SurvivalTool"])]</xpath>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/StatDef[defName="GeneralLaborSpeed" or defName="SmoothingSpeed" or defName="MedicalTendQuality" or defName="StonecuttingSpeed" or defName="ElectronicCraftingSpeed" or defName="SmeltingSpeed" or defName="MedicalTendSpeed" or defName="ButcheryMechanoidSpeed" or defName="ArrestSuccessChance" or defName="ResearchSpeed" or defName="SmithingSpeed" or defName="ConstructSuccessChance"]/parts[not(li[@Class="SurvivalToolsLite.StatPart_SurvivalTool"])]</xpath>
+            <value>
+                <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                    <noToolStatFactor>1</noToolStatFactor>
+                    <noToolStatFactorHardcore>1</noToolStatFactorHardcore>
+                </li>
+            </value>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/StatDef[defName="FoodPoisonChance"][not(parts)]</xpath>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/StatDef[defName="FoodPoisonChance"][not(parts)]</xpath>
+            <value>
+                <parts />
+            </value>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/StatDef[defName="FoodPoisonChance"]/parts[not(li[@Class="PEMC.PanSafety"])]</xpath>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/StatDef[defName="FoodPoisonChance"]/parts[not(li[@Class="PEMC.PanSafety"])]</xpath>
+            <value>
+                <li Class="PEMC.PanSafety" />
+            </value>
+        </match>
+    </Operation>
+</Patch>

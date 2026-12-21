@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+    <DamageDef ParentName="CutBase">
+        <defName>FrostBurn</defName>
+        <label>Frost burn</label>
+    </DamageDef>
+    <DamageDef ParentName="CutBase">
+        <defName>FireBurn</defName>
+        <label>Fire burn</label>
+    </DamageDef>
+    <DamageDef>
+        <defName>LubricantSpray</defName>
+        <label>lubricant spray</label>
+        <workerClass>PEMC.OilSpray</workerClass>
+        <canInterruptJobs>false</canInterruptJobs>
+        <makesBlood>false</makesBlood>
+        <defaultDamage>15</defaultDamage>
+        <hediff>LubricantSoaked</hediff>
+        <explosionCellFleck>BlastExtinguisher</explosionCellFleck>
+        <explosionColorEdge>(1, 1, 1, 0.05)</explosionColorEdge>
+        <soundExplosion>Explosion_Stun</soundExplosion>
+        <harmsHealth>false</harmsHealth>
+        <combatLogRules>Damage_Extinguish</combatLogRules>
+        <consideredHelpful>false</consideredHelpful>
+    </DamageDef>
+</Defs>

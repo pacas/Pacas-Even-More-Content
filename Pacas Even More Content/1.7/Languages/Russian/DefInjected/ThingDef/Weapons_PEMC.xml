@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <!-- Оружие ближнего боя -->
+    <PEMC_FlameGreatSword.label>пылающий двуручный меч</PEMC_FlameGreatSword.label>
+    <PEMC_FlameGreatSword.description>Порошок феникса раскаляет клинок. Острые удары оставляют болезненные ожоги. При попадании на 20 урона и выше пытается поджечь цель. Если на живой цели накоплено от 40% эффекта противоположной стихии, удар вызовет термический шок.</PEMC_FlameGreatSword.description>
+    <PEMC_FlameGreatSword.tools.0.label>навершие</PEMC_FlameGreatSword.tools.0.label>
+    <PEMC_FlameGreatSword.tools.1.label>остриё</PEMC_FlameGreatSword.tools.1.label>
+    <PEMC_FlameGreatSword.tools.2.label>пылающее лезвие</PEMC_FlameGreatSword.tools.2.label>
+    <PEMC_FlameKatana.label>пылающая катана</PEMC_FlameKatana.label>
+    <PEMC_FlameKatana.description>Порошок феникса раскаляет клинок. Острые удары оставляют болезненные ожоги. Наносит на 35% больше урона горящим целям. Если на живой цели накоплено от 40% эффекта противоположной стихии, удар вызовет термический шок.</PEMC_FlameKatana.description>
+    <PEMC_FlameKatana.tools.0.label>навершие</PEMC_FlameKatana.tools.0.label>
+    <PEMC_FlameKatana.tools.1.label>остриё</PEMC_FlameKatana.tools.1.label>
+    <PEMC_FlameKatana.tools.2.label>пылающее лезвие</PEMC_FlameKatana.tools.2.label>
+    <PEMC_FlameSpear.label>пылающее копьё</PEMC_FlameSpear.label>
+    <PEMC_FlameSpear.description>Порошок феникса раскаляет клинок. Острые удары оставляют болезненные ожоги. Узкое остриё особенно хорошо пробивает броню. Если на живой цели накоплено от 40% эффекта противоположной стихии, удар вызовет термический шок.</PEMC_FlameSpear.description>
+    <PEMC_FlameSpear.tools.0.label>древко</PEMC_FlameSpear.tools.0.label>
+    <PEMC_FlameSpear.tools.1.label>пылающий наконечник</PEMC_FlameSpear.tools.1.label>
+    <PEMC_FlameSpear.tools.2.label>пылающее лезвие</PEMC_FlameSpear.tools.2.label>
+    <PEMC_FrostGreataxe.label>ледяная секира</PEMC_FrostGreataxe.label>
+    <PEMC_FrostGreataxe.description>Порошок кирина охлаждает клинок. Острые удары замедляют цель и снижают манипуляцию. Наносит на 35% больше урона при обморожении от 40%. Если на живой цели накоплено от 40% эффекта противоположной стихии, удар вызовет термический шок.</PEMC_FrostGreataxe.description>
+    <PEMC_FrostGreataxe.tools.0.label>навершие</PEMC_FrostGreataxe.tools.0.label>
+    <PEMC_FrostGreataxe.tools.1.label>ледяное лезвие</PEMC_FrostGreataxe.tools.1.label>
+    <PEMC_FrostDagger.label>ледяной кинжал</PEMC_FrostDagger.label>
+    <PEMC_FrostDagger.description>Порошок кирина охлаждает клинок. Острые удары замедляют цель и снижают манипуляцию. За единицу урона накладывает вдвое больше обморожения. Если на живой цели накоплено от 40% эффекта противоположной стихии, удар вызовет термический шок.</PEMC_FrostDagger.description>
+    <PEMC_FrostDagger.tools.0.label>навершие</PEMC_FrostDagger.tools.0.label>
+    <PEMC_FrostDagger.tools.1.label>ледяное лезвие</PEMC_FrostDagger.tools.1.label>
+    <PEMC_FrostDagger.tools.2.label>остриё</PEMC_FrostDagger.tools.2.label>
+    <PEMC_FrostRapier.label>ледяная рапира</PEMC_FrostRapier.label>
+    <PEMC_FrostRapier.description>Порошок кирина охлаждает клинок. Острые удары замедляют цель и снижают манипуляцию. При обморожении от 40% каждый пробивший защиту удар с вероятностью 20% выбивает оружие из рук. Если на живой цели накоплено от 40% эффекта противоположной стихии, удар вызовет термический шок.</PEMC_FrostRapier.description>
+    <PEMC_FrostRapier.tools.0.label>навершие</PEMC_FrostRapier.tools.0.label>
+    <PEMC_FrostRapier.tools.1.label>ледяное лезвие</PEMC_FrostRapier.tools.1.label>
+    <PEMC_FrostRapier.tools.2.label>остриё</PEMC_FrostRapier.tools.2.label>
+    <!-- Стрелковое оружие -->
+    <PEMC_Gun_Acid_Scourge.label>кислотный бич</PEMC_Gun_Acid_Scourge.label>
+    <PEMC_Gun_Acid_Scourge.description>Пистолет-пулемет, стреляющий ядовитыми дротиками с кислотными наконечниками небольшими очередями. Небольшой урон, средняя дальность, средняя скорострельность, но его особые патроны пробивают броню кислотой и отравляют врагов. Вам не захочется слышать их крики.</PEMC_Gun_Acid_Scourge.description>
+    <PEMC_Gun_Acid_Scourge.tools.0.label>приклад</PEMC_Gun_Acid_Scourge.tools.0.label>
+    <PEMC_Gun_Acid_Scourge.tools.1.label>ствол</PEMC_Gun_Acid_Scourge.tools.1.label>
+    <PEMC_Gun_Acid_Scourge.tools.2.label>дуло</PEMC_Gun_Acid_Scourge.tools.2.label>
+    <!-- Гранаты -->
+    <PEMC_Grenade_Lubricant.label>смазка WD-400</PEMC_Grenade_Lubricant.label>
+    <PEMC_Grenade_Lubricant.description>Пахнет маслом, отчаянием и робкой надеждой. Тушит огонь, но оставляет горючие лужи. Облитые цели медленнее двигаются, лучше уклоняются и могут поскользнуться. Смазанные двери открываются на 25% быстрее в течение 12 часов.</PEMC_Grenade_Lubricant.description>
+    <PEMC_Grenade_Lubricant.verbs.li.label>бросить WD-400</PEMC_Grenade_Lubricant.verbs.li.label>
+</LanguageData>

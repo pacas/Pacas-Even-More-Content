@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <CreateBigGlowstone.label>вырастить крупный кристалл светокамня</CreateBigGlowstone.label>
+    <CreateBigGlowstone.description>Вырастить крупный кристалл светокамня.</CreateBigGlowstone.description>
+    <CreateBigGlowstone.jobString>Выращивает кристалл.</CreateBigGlowstone.jobString>
+    <CreateBigColdstone.label>вырастить крупный кристалл хладокамня</CreateBigColdstone.label>
+    <CreateBigColdstone.description>Вырастить крупный кристалл хладокамня.</CreateBigColdstone.description>
+    <CreateBigColdstone.jobString>Выращивает кристалл.</CreateBigColdstone.jobString>
+    <CreateBigQuartz.label>вырастить крупный кристалл кварца</CreateBigQuartz.label>
+    <CreateBigQuartz.description>Вырастить крупный кристалл кварца.</CreateBigQuartz.description>
+    <CreateBigQuartz.jobString>Выращивает кристалл.</CreateBigQuartz.jobString>
+    <CreateBigAmethyst.label>вырастить крупный кристалл аметиста</CreateBigAmethyst.label>
+    <CreateBigAmethyst.description>Вырастить крупный кристалл аметиста.</CreateBigAmethyst.description>
+    <CreateBigAmethyst.jobString>Выращивает кристалл.</CreateBigAmethyst.jobString>
+    <CreateMediumFossil.label>реконструировать среднюю окаменелость</CreateMediumFossil.label>
+    <CreateMediumFossil.description>Реконструировать среднюю окаменелость.</CreateMediumFossil.description>
+    <CreateMediumFossil.jobString>Реконструирует окаменелость.</CreateMediumFossil.jobString>
+    <CreateBigFossil.label>реконструировать крупную окаменелость</CreateBigFossil.label>
+    <CreateBigFossil.description>Реконструировать крупную окаменелость.</CreateBigFossil.description>
+    <CreateBigFossil.jobString>Реконструирует окаменелость.</CreateBigFossil.jobString>
+</LanguageData>

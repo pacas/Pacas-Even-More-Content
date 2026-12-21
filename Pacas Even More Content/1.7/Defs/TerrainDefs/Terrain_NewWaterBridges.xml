@@ -1,0 +1,449 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+    <!-- Основа для лёгких мостов -->
+    <!-- Ещё нужно доработать -->
+    <TerrainDef Name="LightBridgeSK" ParentName="Bridge" Abstract="True">
+        <defName IsNull="True" />
+        <description>A flat surface on supportive beams which can be built over water. You can build light structures on bridges, but be careful - bridges are fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <terrainAffordanceNeeded>Bridgeable</terrainAffordanceNeeded>
+        <statBases>
+            <MaxHitPoints>100</MaxHitPoints>
+            <WorkToBuild>1500</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+        </statBases>
+        <costList Inherit="False" />
+    </TerrainDef>
+    <!-- Основа для тяжёлых мостов -->
+    <TerrainDef Name="HeavyBridgeSK" ParentName="HeavyBridge" Abstract="True">
+        <defName IsNull="True" />
+        <description>A flat surface of the chosen material on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridge_MenuIcon</uiIconPath>
+        <terrainAffordanceNeeded>Bridgeable</terrainAffordanceNeeded>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>2000</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+        </statBases>
+        <costList Inherit="False" />
+        <destroyOnBombDamageThreshold>80</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef Name="BridgeMetalBaseSK" ParentName="HeavyBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgeMetalPlate</texturePath>
+    </TerrainDef>
+    <TerrainDef Name="BridgeBricksBaseSK" ParentName="HeavyBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgeBricks</texturePath>
+    </TerrainDef>
+    <TerrainDef Name="BridgeStoneBaseSK" ParentName="HeavyBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgeStone</texturePath>
+    </TerrainDef>
+    <TerrainDef Name="BridgePlatesBaseSK" ParentName="HeavyBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgePlates</texturePath>
+    </TerrainDef>
+    <!-- Основа для глубоководных мостов -->
+    <TerrainDef Name="DeepWaterBridgeSK" ParentName="HeavyBridge" Abstract="True">
+        <defName IsNull="True" />
+        <description>A flat surface of the chosen material on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridge_MenuIcon</uiIconPath>
+        <terrainAffordanceNeeded>BridgeableDeepWater</terrainAffordanceNeeded>
+        <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToBuild>2500</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+        </statBases>
+        <costList Inherit="False" />
+        <destroyOnBombDamageThreshold>130</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef Name="DeepBridgeMetalBaseSK" ParentName="DeepWaterBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgeMetalPlate</texturePath>
+    </TerrainDef>
+    <TerrainDef Name="DeepBridgeBricksBaseSK" ParentName="DeepWaterBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgeBricks</texturePath>
+    </TerrainDef>
+    <TerrainDef Name="DeepBridgeStoneBaseSK" ParentName="DeepWaterBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgeStone</texturePath>
+    </TerrainDef>
+    <TerrainDef Name="DeepBridgePlatesBaseSK" ParentName="DeepWaterBridgeSK" Abstract="True">
+        <texturePath>Terrain/Surfaces/BBP_BridgePlates</texturePath>
+    </TerrainDef>
+    <!-- Тяжёлые мосты -->
+    <TerrainDef ParentName="BridgeBricksBaseSK">
+        <defName>HeavyBridgeBricks</defName>
+        <label>brick bridge</label>
+        <description>A flat brick surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(125,60,30)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeBricks_MenuIcon</uiIconPath>
+        <costList>
+            <ClayBrick>16</ClayBrick>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>2000</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>80</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgePlatesBaseSK">
+        <defName>HeavyBridgeReinforcedConcrete</defName>
+        <label>reinforced concrete bridge</label>
+        <description>A flat surface from reinforced concrete on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Much stronger than regular bridges, but ugly to look at.</description>
+        <color>(122,122,120)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeConcrete_MenuIcon</uiIconPath>
+        <destroyOnBombDamageThreshold>155</destroyOnBombDamageThreshold>
+        <statBases>
+            <Beauty>-2</Beauty>
+            <MaxHitPoints>300</MaxHitPoints>
+            <WorkToBuild>2550</WorkToBuild>
+        </statBases>
+        <costList>
+            <ReinforcedConcrete>8</ReinforcedConcrete>
+            <Plasteel>4</Plasteel>
+        </costList>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeSandstone</defName>
+        <label>sandstone bridge</label>
+        <description>A flat sandstone surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(126,104,94)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeSandstone_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksSandstone>12</BlocksSandstone>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>170</MaxHitPoints>
+            <WorkToBuild>1300</WorkToBuild>
+            <Beauty>1</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>70</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeGranite</defName>
+        <label>granite bridge</label>
+        <description>A flat granite surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(105,95,97)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeGranite_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksGranite>12</BlocksGranite>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>270</MaxHitPoints>
+            <WorkToBuild>2400</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>100</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeLimestone</defName>
+        <label>limestone bridge</label>
+        <description>A flat limestone surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(158,153,135)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeLimestone_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksLimestone>8</BlocksLimestone>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>185</MaxHitPoints>
+            <WorkToBuild>1800</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>75</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeSlate</defName>
+        <label>slate bridge</label>
+        <description>A flat slate surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(105,105,105)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeSlate_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksSlate>12</BlocksSlate>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>195</MaxHitPoints>
+            <WorkToBuild>1550</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>80</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeMarble</defName>
+        <label>marble bridge</label>
+        <description>A flat marble surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(132,135,132)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeMarble_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksMarble>12</BlocksMarble>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>175</MaxHitPoints>
+            <WorkToBuild>2200</WorkToBuild>
+            <Beauty>8</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>70</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <!-- Минералы -->
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeBasalt</defName>
+        <label>basalt bridge</label>
+        <description>A flat basalt surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(50,50,50)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeBasalt_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksBasalt>12</ZF_BlocksBasalt>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <Beauty>2</Beauty>
+            <MaxHitPoints>235</MaxHitPoints>
+            <WorkToBuild>2300</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>145</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeAlabaster</defName>
+        <label>alabaster bridge</label>
+        <description>A flat alabaster surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Beautiful to look at.</description>
+        <color>(215,215,215)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeAlabaster_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksAlabaster>8</ZF_BlocksAlabaster>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <Beauty>7</Beauty>
+            <MaxHitPoints>165</MaxHitPoints>
+            <WorkToBuild>1900</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>65</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgePegmatite</defName>
+        <label>pegmatite bridge</label>
+        <description>A flat pegmatite surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Beautiful to look at.</description>
+        <color>(226,174,156)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgePegmatite_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksPegmatite>8</ZF_BlocksPegmatite>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <Beauty>4</Beauty>
+            <MaxHitPoints>220</MaxHitPoints>
+            <WorkToBuild>2150</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>90</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="BridgeStoneBaseSK">
+        <defName>HeavyBridgeDunite</defName>
+        <label>dunite bridge</label>
+        <description>A flat dunite surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Beautiful to look at.</description>
+        <color>(166,210,121)</color>
+        <uiIconPath>Terrain/Icons/Heavy/HeavyBridgeDunite_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksDunite>8</ZF_BlocksDunite>
+            <Plasteel>4</Plasteel>
+        </costList>
+        <statBases>
+            <Beauty>1</Beauty>
+            <MaxHitPoints>245</MaxHitPoints>
+            <WorkToBuild>2250</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>115</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <!-- Глубоководные мосты -->
+    <TerrainDef ParentName="DeepBridgeBricksBaseSK">
+        <defName>DeepWaterBridgeBricks</defName>
+        <label>deep water brick bridge</label>
+        <description>A flat brick surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(125,60,30)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeBricks_MenuIcon</uiIconPath>
+        <costList>
+            <ClayBrick>20</ClayBrick>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <MaxHitPoints>260</MaxHitPoints>
+            <WorkToBuild>2500</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>140</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgePlatesBaseSK">
+        <defName>DeepWaterBridgeReinforcedConcrete</defName>
+        <label>deep water reinforced concrete bridge</label>
+        <description>A flat surface from reinforced concrete on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Much stronger than regular bridges, but ugly to look at.</description>
+        <color>(122,122,120)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeConcrete_MenuIcon</uiIconPath>
+        <destroyOnBombDamageThreshold>215</destroyOnBombDamageThreshold>
+        <statBases>
+            <MaxHitPoints>360</MaxHitPoints>
+            <Beauty>-2</Beauty>
+            <WorkToBuild>3050</WorkToBuild>
+        </statBases>
+        <costList>
+            <ReinforcedConcrete>16</ReinforcedConcrete>
+        </costList>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeSandstone</defName>
+        <label>deep water sandstone bridge</label>
+        <description>A flat sandstone surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(126,104,94)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeSandstone_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksSandstone>16</BlocksSandstone>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <MaxHitPoints>230</MaxHitPoints>
+            <WorkToBuild>1800</WorkToBuild>
+            <Beauty>1</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>130</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeGranite</defName>
+        <label>deep water granite bridge</label>
+        <description>A flat granite surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(105,95,97)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeGranite_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksGranite>16</BlocksGranite>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <MaxHitPoints>330</MaxHitPoints>
+            <WorkToBuild>2900</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>160</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeLimestone</defName>
+        <label>deep water limestone bridge</label>
+        <description>A flat limestone surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(158,153,135)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeLimestone_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksLimestone>12</BlocksLimestone>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <MaxHitPoints>245</MaxHitPoints>
+            <WorkToBuild>2300</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>135</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeSlate</defName>
+        <label>deep water slate bridge</label>
+        <description>A flat slate surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(105,105,105)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeSlate_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksSlate>16</BlocksSlate>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <MaxHitPoints>255</MaxHitPoints>
+            <WorkToBuild>2050</WorkToBuild>
+            <Beauty>2</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>140</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeMarble</defName>
+        <label>deep water marble bridge</label>
+        <description>A flat marble surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(132,135,132)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeMarble_MenuIcon</uiIconPath>
+        <costList>
+            <BlocksMarble>16</BlocksMarble>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <MaxHitPoints>235</MaxHitPoints>
+            <WorkToBuild>2700</WorkToBuild>
+            <Beauty>8</Beauty>
+        </statBases>
+        <destroyOnBombDamageThreshold>130</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <!-- Минералы -->
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeBasalt</defName>
+        <label>deep water basalt bridge</label>
+        <description>A flat basalt surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well.</description>
+        <color>(50,50,50)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeBasalt_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksBasalt>16</ZF_BlocksBasalt>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <Beauty>2</Beauty>
+            <MaxHitPoints>295</MaxHitPoints>
+            <WorkToBuild>2800</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>205</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeAlabaster</defName>
+        <label>deep water alabaster bridge</label>
+        <description>A flat alabaster surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Beautiful to look at.</description>
+        <color>(105,105,105)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeAlabaster_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksAlabaster>12</ZF_BlocksAlabaster>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <Beauty>7</Beauty>
+            <MaxHitPoints>225</MaxHitPoints>
+            <WorkToBuild>2400</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>125</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgePegmatite</defName>
+        <label>deep water pegmatite bridge</label>
+        <description>A flat pegmatite surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Beautiful to look at.</description>
+        <color>(215,215,215)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgePegmatite_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksPegmatite>12</ZF_BlocksPegmatite>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <Beauty>4</Beauty>
+            <MaxHitPoints>280</MaxHitPoints>
+            <WorkToBuild>2650</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>150</destroyOnBombDamageThreshold>
+    </TerrainDef>
+    <TerrainDef ParentName="DeepBridgeStoneBaseSK">
+        <defName>DeepWaterBridgeDunite</defName>
+        <label>deep water dunite bridge</label>
+        <description>A flat dunite surface on supportive beams which can be built over water. You can even build heavy structures on these bridges, but be careful, they are still fragile. If a bridge falls, buildings on top of it fall as well. Beautiful to look at.</description>
+        <color>(166,210,121)</color>
+        <uiIconPath>Terrain/Icons/Deep/DeepWaterBridgeDunite_MenuIcon</uiIconPath>
+        <costList>
+            <ZF_BlocksDunite>12</ZF_BlocksDunite>
+            <ReinforcedConcrete>4</ReinforcedConcrete>
+        </costList>
+        <statBases>
+            <Beauty>1</Beauty>
+            <MaxHitPoints>305</MaxHitPoints>
+            <WorkToBuild>2750</WorkToBuild>
+        </statBases>
+        <destroyOnBombDamageThreshold>175</destroyOnBombDamageThreshold>
+    </TerrainDef>
+</Defs>

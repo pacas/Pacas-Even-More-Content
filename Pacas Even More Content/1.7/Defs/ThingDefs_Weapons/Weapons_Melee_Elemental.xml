@@ -1,0 +1,582 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+    <!-- Пламя -->
+    <ThingDef ParentName="WeaponIndustrialBase">
+        <defName>PEMC_FlameGreatSword</defName>
+        <label>blazing greatsword</label>
+        <description>Forged with feenix powder. Sharp hits inflict painful burns. A penetrating strike dealing at least 20 damage tries to ignite the victim. Strike a living target with at least 40% of the opposite effect to cause thermal shock.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Melee/PEMC_Flame_Greatsword</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+        <soundInteract>InteractMelee</soundInteract>
+        <techLevel>Industrial</techLevel>
+        <relicChance>0.7</relicChance>
+        <weaponTags>
+            <li>HitechMelee2H</li>
+        </weaponTags>
+        <stuffCategories>
+            <li>RuggedMetallic</li>
+        </stuffCategories>
+        <costStuffCount>80</costStuffCount>
+        <costList>
+            <LivingFirePowder>20</LivingFirePowder>
+            <Prometheum>35</Prometheum>
+            <StelliteAlloy>10</StelliteAlloy>
+        </costList>
+        <statBases>
+            <WorkToMake>28000</WorkToMake>
+            <Bulk>13</Bulk>
+            <Mass>9</Mass>
+            <MeleeCounterParryBonus>2</MeleeCounterParryBonus>
+        </statBases>
+        <equippedAngleOffset>-45</equippedAngleOffset>
+        <equippedStatOffsets>
+            <MeleeCritChance>1</MeleeCritChance>
+            <MeleeParryChance>0.7</MeleeParryChance>
+            <MeleeDodgeChance>0.2</MeleeDodgeChance>
+        </equippedStatOffsets>
+        <tools>
+            <li Class="CombatExtended.ToolCE">
+                <label>handle</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>8</power>
+                <cooldownTime>1.5</cooldownTime>
+                <chanceFactor>0.1</chanceFactor>
+                <armorPenetrationBlunt>6</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>point</label>
+                <capacities>
+                    <li>Stab</li>
+                    <li>FireBurn</li>
+                </capacities>
+                <power>34</power>
+                <cooldownTime>1.55</cooldownTime>
+                <chanceFactor>0.55</chanceFactor>
+                <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                <armorPenetrationSharp>18</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Point</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>blazing edge</label>
+                <capacities>
+                    <li>Cut</li>
+                    <li>FireBurn</li>
+                </capacities>
+                <power>40</power>
+                <cooldownTime>1.7</cooldownTime>
+                <chanceFactor>1.35</chanceFactor>
+                <armorPenetrationBlunt>19</armorPenetrationBlunt>
+                <armorPenetrationSharp>16</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+            </li>
+        </tools>
+        <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Fire</element>
+                <igniteMinDamage>20</igniteMinDamage>
+            </li>
+            <li Class="CombatExtended.GunDrawExtension">
+                <DrawSize>1.2,1.2</DrawSize>
+            </li>
+        </modExtensions>
+        <weaponClasses>
+            <li>MeleePiercer</li>
+        </weaponClasses>
+        <thingCategories>
+            <li>HeavyMelee</li>
+            <li>SharpMelee</li>
+        </thingCategories>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>16</Crafting>
+            </skillRequirements>
+            <researchPrerequisite>PEMC_Pyrochemistry</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+    <ThingDef ParentName="WeaponIndustrialBase">
+        <defName>PEMC_FlameKatana</defName>
+        <label>blazing katana</label>
+        <description>Forged with feenix powder. Sharp hits inflict painful burns. Deals 35% more damage to burning targets. Strike a living target with at least 40% of the opposite effect to cause thermal shock.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Melee/PEMC_Flame_Katana</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+        <soundInteract>InteractMelee</soundInteract>
+        <techLevel>Industrial</techLevel>
+        <relicChance>0.7</relicChance>
+        <weaponTags>
+            <li>HitechMelee</li>
+            <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+        <stuffCategories>
+            <li>RuggedMetallic</li>
+        </stuffCategories>
+        <costStuffCount>60</costStuffCount>
+        <costList>
+            <LivingFirePowder>16</LivingFirePowder>
+            <Prometheum>25</Prometheum>
+            <StelliteAlloy>5</StelliteAlloy>
+        </costList>
+        <statBases>
+            <WorkToMake>24000</WorkToMake>
+            <Bulk>8</Bulk>
+            <Mass>3</Mass>
+            <MeleeCounterParryBonus>2.4</MeleeCounterParryBonus>
+        </statBases>
+        <equippedAngleOffset>-45</equippedAngleOffset>
+        <equippedStatOffsets>
+            <MeleeCritChance>1.1</MeleeCritChance>
+            <MeleeParryChance>0.9</MeleeParryChance>
+            <MeleeDodgeChance>0.4</MeleeDodgeChance>
+        </equippedStatOffsets>
+        <tools>
+            <li Class="CombatExtended.ToolCE">
+                <label>handle</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>6</power>
+                <cooldownTime>1.5</cooldownTime>
+                <chanceFactor>0.1</chanceFactor>
+                <armorPenetrationBlunt>6</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>point</label>
+                <capacities>
+                    <li>Stab</li>
+                    <li>FireBurn</li>
+                </capacities>
+                <power>23</power>
+                <cooldownTime>1.2</cooldownTime>
+                <chanceFactor>0.55</chanceFactor>
+                <armorPenetrationBlunt>1</armorPenetrationBlunt>
+                <armorPenetrationSharp>8</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Point</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>blazing edge</label>
+                <capacities>
+                    <li>Cut</li>
+                    <li>FireBurn</li>
+                </capacities>
+                <power>27</power>
+                <cooldownTime>1.4</cooldownTime>
+                <chanceFactor>1.35</chanceFactor>
+                <armorPenetrationBlunt>6</armorPenetrationBlunt>
+                <armorPenetrationSharp>21</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+            </li>
+        </tools>
+        <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Fire</element>
+                <burningDamageMultiplier>1.35</burningDamageMultiplier>
+            </li>
+            <li Class="CombatExtended.GunDrawExtension">
+                <DrawSize>1.2,1.2</DrawSize>
+            </li>
+        </modExtensions>
+        <weaponClasses>
+            <li>MeleePiercer</li>
+        </weaponClasses>
+        <thingCategories>
+            <li>SharpMelee</li>
+        </thingCategories>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>16</Crafting>
+            </skillRequirements>
+            <researchPrerequisite>PEMC_Pyrochemistry</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+    <ThingDef ParentName="WeaponIndustrialBase">
+        <defName>PEMC_FlameSpear</defName>
+        <label>blazing spear</label>
+        <description>Forged with feenix powder. Sharp hits inflict painful burns. Its narrow point excels at piercing armour. Strike a living target with at least 40% of the opposite effect to cause thermal shock.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Melee/PEMC_Flame_Spear</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+        <soundInteract>InteractMelee</soundInteract>
+        <techLevel>Industrial</techLevel>
+        <relicChance>0.7</relicChance>
+        <weaponTags>
+            <li>HitechMelee2H</li>
+        </weaponTags>
+        <stuffCategories>
+            <li>RuggedMetallic</li>
+        </stuffCategories>
+        <costStuffCount>50</costStuffCount>
+        <costList>
+            <LivingFirePowder>14</LivingFirePowder>
+            <Prometheum>10</Prometheum>
+            <StelliteAlloy>2</StelliteAlloy>
+        </costList>
+        <statBases>
+            <WorkToMake>18000</WorkToMake>
+            <Bulk>10</Bulk>
+            <Mass>4</Mass>
+            <MeleeCounterParryBonus>0.5</MeleeCounterParryBonus>
+        </statBases>
+        <equippedAngleOffset>-45</equippedAngleOffset>
+        <equippedStatOffsets>
+            <MeleeCritChance>0.25</MeleeCritChance>
+            <MeleeParryChance>0.15</MeleeParryChance>
+            <MeleeDodgeChance>0.2</MeleeDodgeChance>
+        </equippedStatOffsets>
+        <tools>
+            <li Class="CombatExtended.ToolCE">
+                <label>handle</label>
+                <capacities>
+                    <li>Poke</li>
+                </capacities>
+                <power>8</power>
+                <cooldownTime>2.0</cooldownTime>
+                <chanceFactor>0.15</chanceFactor>
+                <armorPenetrationBlunt>8</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>blazing tip</label>
+                <capacities>
+                    <li>Stab</li>
+                    <li>FireBurn</li>
+                </capacities>
+                <power>30</power>
+                <cooldownTime>2</cooldownTime>
+                <chanceFactor>1.5</chanceFactor>
+                <armorPenetrationBlunt>10</armorPenetrationBlunt>
+                <armorPenetrationSharp>39.5</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>blazing edge</label>
+                <capacities>
+                    <li>Cut</li>
+                    <li>FireBurn</li>
+                </capacities>
+                <power>19</power>
+                <cooldownTime>1.8</cooldownTime>
+                <chanceFactor>0.2</chanceFactor>
+                <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                <armorPenetrationSharp>11.8</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+            </li>
+        </tools>
+        <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Fire</element>
+            </li>
+            <li Class="CombatExtended.GunDrawExtension">
+                <DrawSize>1.5,1.5</DrawSize>
+            </li>
+        </modExtensions>
+        <weaponClasses>
+            <li>MeleePiercer</li>
+        </weaponClasses>
+        <thingCategories>
+            <li>SharpMelee</li>
+            <li>HeavyMelee</li>
+        </thingCategories>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>16</Crafting>
+            </skillRequirements>
+            <researchPrerequisite>PEMC_Pyrochemistry</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+    <!-- Мороз -->
+    <ThingDef ParentName="WeaponIndustrialBase">
+        <defName>PEMC_FrostGreataxe</defName>
+        <label>frost greataxe</label>
+        <description>Forged with kirin powder. Sharp hits slow the victim and impair manipulation. Deals 35% more damage at 40% frost buildup or higher. Strike a living target with at least 40% of the opposite effect to cause thermal shock.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Melee/PEMC_Frost_Greataxe</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+        <soundInteract>InteractMelee</soundInteract>
+        <techLevel>Industrial</techLevel>
+        <relicChance>0.7</relicChance>
+        <weaponTags>
+            <li>HitechMelee2H</li>
+        </weaponTags>
+        <stuffCategories>
+            <li>RuggedMetallic</li>
+        </stuffCategories>
+        <costStuffCount>100</costStuffCount>
+        <costList>
+            <LivingFrostPowder>20</LivingFrostPowder>
+            <Coldstone>25</Coldstone>
+            <PobediteAlloy>10</PobediteAlloy>
+        </costList>
+        <statBases>
+            <WorkToMake>38000</WorkToMake>
+            <Bulk>21</Bulk>
+            <Mass>14</Mass>
+            <MeleeCounterParryBonus>0.1</MeleeCounterParryBonus>
+        </statBases>
+        <equippedAngleOffset>-45</equippedAngleOffset>
+        <equippedStatOffsets>
+            <MeleeCritChance>1</MeleeCritChance>
+            <MeleeParryChance>0.9</MeleeParryChance>
+            <MeleeDodgeChance>0</MeleeDodgeChance>
+        </equippedStatOffsets>
+        <tools>
+            <li Class="CombatExtended.ToolCE">
+                <label>handle</label>
+                <capacities>
+                    <li>Poke</li>
+                </capacities>
+                <power>8</power>
+                <cooldownTime>1.5</cooldownTime>
+                <chanceFactor>0.1</chanceFactor>
+                <armorPenetrationBlunt>6</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>icy edge</label>
+                <capacities>
+                    <li>Cut</li>
+                    <li>FrostBurn</li>
+                </capacities>
+                <power>68</power>
+                <cooldownTime>2.8</cooldownTime>
+                <chanceFactor>4</chanceFactor>
+                <armorPenetrationBlunt>23</armorPenetrationBlunt>
+                <armorPenetrationSharp>21</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+            </li>
+        </tools>
+        <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Frost</element>
+                <frozenDamageMultiplier>1.35</frozenDamageMultiplier>
+            </li>
+            <li Class="CombatExtended.GunDrawExtension">
+                <DrawSize>1.4,1.4</DrawSize>
+            </li>
+        </modExtensions>
+        <weaponClasses>
+            <li>MeleePiercer</li>
+            <li>MeleeBlunt</li>
+        </weaponClasses>
+        <thingCategories>
+            <li>HeavyMelee</li>
+            <li>SharpMelee</li>
+        </thingCategories>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>16</Crafting>
+            </skillRequirements>
+            <researchPrerequisite>PEMC_Cryogenics</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+    <ThingDef ParentName="WeaponIndustrialBase">
+        <defName>PEMC_FrostDagger</defName>
+        <label>frost dagger</label>
+        <description>Forged with kirin powder. Sharp hits slow the victim and impair manipulation. Builds up frost twice as fast per point of damage. Strike a living target with at least 40% of the opposite effect to cause thermal shock.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Melee/PEMC_Frost_Dagger</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+        <soundInteract>InteractMelee</soundInteract>
+        <techLevel>Industrial</techLevel>
+        <relicChance>0.7</relicChance>
+        <weaponTags>
+            <li>HitechMelee</li>
+            <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+        <stuffCategories>
+            <li>RuggedMetallic</li>
+        </stuffCategories>
+        <costStuffCount>40</costStuffCount>
+        <costList>
+            <LivingFrostPowder>12</LivingFrostPowder>
+            <Coldstone>10</Coldstone>
+            <PobediteAlloy>3</PobediteAlloy>
+        </costList>
+        <statBases>
+            <WorkToMake>21500</WorkToMake>
+            <Bulk>2.8</Bulk>
+            <Mass>1.3</Mass>
+            <MeleeCounterParryBonus>0.7</MeleeCounterParryBonus>
+        </statBases>
+        <equippedAngleOffset>-45</equippedAngleOffset>
+        <equippedStatOffsets>
+            <MeleeCritChance>0.4</MeleeCritChance>
+            <MeleeParryChance>1.1</MeleeParryChance>
+            <MeleeDodgeChance>2</MeleeDodgeChance>
+        </equippedStatOffsets>
+        <tools>
+            <li Class="CombatExtended.ToolCE">
+                <label>handle</label>
+                <capacities>
+                    <li>Poke</li>
+                </capacities>
+                <power>8</power>
+                <cooldownTime>1.5</cooldownTime>
+                <chanceFactor>0.1</chanceFactor>
+                <armorPenetrationBlunt>6</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>icy edge</label>
+                <capacities>
+                    <li>Cut</li>
+                    <li>FrostBurn</li>
+                </capacities>
+                <power>13</power>
+                <cooldownTime>0.9</cooldownTime>
+                <chanceFactor>0.9</chanceFactor>
+                <armorPenetrationBlunt>2</armorPenetrationBlunt>
+                <armorPenetrationSharp>9</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Blade</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>point</label>
+                <capacities>
+                    <li>Stab</li>
+                    <li>FrostBurn</li>
+                </capacities>
+                <power>13</power>
+                <cooldownTime>1</cooldownTime>
+                <chanceFactor>1.2</chanceFactor>
+                <armorPenetrationBlunt>1.2</armorPenetrationBlunt>
+                <armorPenetrationSharp>12</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Point</linkedBodyPartsGroup>
+            </li>
+        </tools>
+        <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Frost</element>
+                <buildupMultiplier>2</buildupMultiplier>
+            </li>
+            <li Class="CombatExtended.GunDrawExtension">
+                <DrawSize>0.8,0.8</DrawSize>
+            </li>
+        </modExtensions>
+        <weaponClasses>
+            <li>MeleePiercer</li>
+        </weaponClasses>
+        <thingCategories>
+            <li>AgileMelee</li>
+            <li>SharpMelee</li>
+        </thingCategories>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>16</Crafting>
+            </skillRequirements>
+            <researchPrerequisite>PEMC_Cryogenics</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+    <ThingDef ParentName="WeaponIndustrialBase">
+        <defName>PEMC_FrostRapier</defName>
+        <label>frost rapier</label>
+        <description>Forged with kirin powder. Sharp hits slow the victim and impair manipulation. At 40% frost or higher, each penetrating hit has a 20% chance to disarm the victim. Strike a living target with at least 40% of the opposite effect to cause thermal shock.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Melee/PEMC_Frost_Rapier</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+        <soundInteract>InteractMelee</soundInteract>
+        <techLevel>Industrial</techLevel>
+        <relicChance>0.7</relicChance>
+        <weaponTags>
+            <li>HitechMelee</li>
+            <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+        <stuffCategories>
+            <li>RuggedMetallic</li>
+        </stuffCategories>
+        <costStuffCount>65</costStuffCount>
+        <costList>
+            <LivingFrostPowder>15</LivingFrostPowder>
+            <Coldstone>15</Coldstone>
+            <PobediteAlloy>7</PobediteAlloy>
+        </costList>
+        <statBases>
+            <WorkToMake>28500</WorkToMake>
+            <Bulk>5.8</Bulk>
+            <Mass>2.3</Mass>
+            <MeleeCounterParryBonus>2</MeleeCounterParryBonus>
+        </statBases>
+        <equippedAngleOffset>-45</equippedAngleOffset>
+        <equippedStatOffsets>
+            <MeleeCritChance>0.1</MeleeCritChance>
+            <MeleeParryChance>2</MeleeParryChance>
+            <MeleeDodgeChance>1.3</MeleeDodgeChance>
+        </equippedStatOffsets>
+        <tools>
+            <li Class="CombatExtended.ToolCE">
+                <label>handle</label>
+                <capacities>
+                    <li>Poke</li>
+                </capacities>
+                <power>8</power>
+                <cooldownTime>1.5</cooldownTime>
+                <chanceFactor>0.1</chanceFactor>
+                <armorPenetrationBlunt>6</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>icy edge</label>
+                <capacities>
+                    <li>Cut</li>
+                    <li>FrostBurn</li>
+                </capacities>
+                <power>14</power>
+                <cooldownTime>1.6</cooldownTime>
+                <chanceFactor>0.2</chanceFactor>
+                <armorPenetrationBlunt>2</armorPenetrationBlunt>
+                <armorPenetrationSharp>11</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Blade</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+                <label>point</label>
+                <capacities>
+                    <li>Stab</li>
+                    <li>FrostBurn</li>
+                </capacities>
+                <power>29</power>
+                <cooldownTime>1.34</cooldownTime>
+                <chanceFactor>1.4</chanceFactor>
+                <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                <armorPenetrationSharp>42</armorPenetrationSharp>
+                <linkedBodyPartsGroup>Point</linkedBodyPartsGroup>
+            </li>
+        </tools>
+        <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Frost</element>
+                <disarmChance>0.2</disarmChance>
+            </li>
+            <li Class="CombatExtended.GunDrawExtension">
+                <DrawSize>0.9,0.9</DrawSize>
+            </li>
+        </modExtensions>
+        <weaponClasses>
+            <li>MeleePiercer</li>
+        </weaponClasses>
+        <thingCategories>
+            <li>AgileMelee</li>
+            <li>SharpMelee</li>
+        </thingCategories>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>16</Crafting>
+            </skillRequirements>
+            <researchPrerequisite>PEMC_Cryogenics</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+</Defs>

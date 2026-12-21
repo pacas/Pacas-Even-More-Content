@@ -1,17 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <loadFolders>
     <v1.4>
-		<li>/</li>
-		<li>1.4</li>
-	</v1.4>
+        <li>/</li>
+        <li>1.4</li>
+    </v1.4>
     <v1.5>
-		<li>/</li>
-		<li>1.5</li>
-		<li IfModActive="notfood.seedsplease">1.5/Mods/SeedsPlease</li>
-	</v1.5>
+        <li>/</li>
+        <li>1.5</li>
+        <li IfModActive="notfood.seedsplease">1.5/Mods/SeedsPlease</li>
+    </v1.5>
     <v1.6>
-		<li>/</li>
-		<li>1.6</li>
-		<li IfModActive="notfood.seedsplease">1.6/Mods/SeedsPlease</li>
-	</v1.6>
+        <li>/</li>
+        <li>1.6</li>
+        <li IfModActive="notfood.seedsplease">1.6/Mods/SeedsPlease</li>
+    </v1.6>
+    <v1.7>
+        <li>/</li>
+        <li>1.7</li>
+        <li IfModActive="notfood.seedsplease">1.7/Mods/SeedsPlease</li>
+        <li IfModActive="ferny.PopupFramework">1.7/Mods/PopupFramework</li>
+    </v1.7>
 </loadFolders>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <Filth_Lubricant.label>лужа смазки</Filth_Lubricant.label>
+    <Filth_Lubricant.description>Горючая лужа WD-400.</Filth_Lubricant.description>
+    <PEMC_GMOCentrifuge.label>генетическая центрифуга</PEMC_GMOCentrifuge.label>
+    <PEMC_GMOCentrifuge.description>Вы точно хотите знать, что там крутится?</PEMC_GMOCentrifuge.description>
+    <Seed_Gigacorn.label>семена гигарузы</Seed_Gigacorn.label>
+    <Seed_Gigacorn.description>Семена гигарузы.</Seed_Gigacorn.description>
+</LanguageData>

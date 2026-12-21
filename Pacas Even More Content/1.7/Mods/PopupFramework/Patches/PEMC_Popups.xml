@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/ThingDef[modExtensions/li[@Class="PEMC.ElementalWeaponExtension"] and not(modExtensions/li[@Class="PopupFramework.ShowPopupExtension"])]</xpath>
+        <value>
+            <li Class="PopupFramework.ShowPopupExtension">
+                <popupDef>PEMC_ThermalShock</popupDef>
+                <tickDelay>0</tickDelay>
+            </li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/StorytellerDef[defName="PEMC_Gym"]</xpath>
+        <value>
+            <li Class="PopupFramework.ShowPopupExtension">
+                <popupDef>PEMC_GymLords</popupDef>
+                <tickDelay>0</tickDelay>
+            </li>
+        </value>
+    </Operation>
+</Patch>

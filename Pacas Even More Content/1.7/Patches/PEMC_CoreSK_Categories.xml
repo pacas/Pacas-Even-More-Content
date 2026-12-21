@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationSequence">
+        <operations>
+            <li Class="PatchOperationInsert">
+                <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Fortifications"]/defNames/li[text()="CE_BarbedWire"]</xpath>
+                <value>
+                    <li>EmbrasureElemental_Flame</li>
+                    <li>EmbrasureElemental_Frost</li>
+                </value>
+            </li>
+            
+            <li Class="PatchOperationRemove">
+                <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Bridges"]/defNames/li[text()="HeavyBridge"]</xpath>
+            </li>
+            
+            <li Class="PatchOperationInsert">
+                <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_PowerSafety"]/defNames/li[text()="Building_RTCircuitBreakerBig"]</xpath>
+                <value>
+                    <li>Building_RTCircuitBreakerExtra</li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Columns"]/defNames</xpath>
+        <value>
+            <li>PEMC_FirefoamColumn</li>
+        </value>
+    </Operation>
+</Patch>
