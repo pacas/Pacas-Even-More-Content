@@ -12,6 +12,7 @@ public static class Startup
     static Startup()
     {
         Gym.Setup();
+        Elements.Setup();
         var harmony = new Harmony("hmc.pacas.evenmorecontent");
         harmony.PatchAll(typeof(Startup).Assembly);
         if (!ModsConfig.IsActive("ferny.PopupFramework")) return;
@@ -27,13 +28,11 @@ public static class Startup
             postfix: new HarmonyMethod(typeof(Startup), nameof(OnCraft)));
     }
 
-    // У всех шести видов оружия одна подсказка. Popup Framework запоминает, что игрок её уже видел.
-    static void OnCraft(Thing __0, Pawn __2)
+    // У всего стихийного оружия одна подсказка. Popup Framework запоминает, что игрок её уже видел.
+    static void OnCraft(Thing product, Pawn worker)
     {
-        if (__2?.Faction != Faction.OfPlayer || __0?.def.defName is not
-            ("PEMC_FlameGreatSword" or "PEMC_FlameKatana" or "PEMC_FlameSpear" or
-             "PEMC_FrostGreataxe" or "PEMC_FrostDagger" or "PEMC_FrostRapier")) return;
-        TryShowTutorial(__0.def);
+        if (worker?.Faction != Faction.OfPlayer || Elements.ForWeapon(product?.def) == null) return;
+        TryShowTutorial(product.def);
     }
 
     internal static void TryShowTutorial(Def source)

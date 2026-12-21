@@ -77,6 +77,10 @@
             </li>
         </tools>
         <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Fire</element>
+                <igniteMinDamage>20</igniteMinDamage>
+            </li>
             <li Class="CombatExtended.GunDrawExtension">
                 <DrawSize>1.2,1.2</DrawSize>
             </li>
@@ -172,6 +176,10 @@
             </li>
         </tools>
         <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Fire</element>
+                <burningDamageMultiplier>1.35</burningDamageMultiplier>
+            </li>
             <li Class="CombatExtended.GunDrawExtension">
                 <DrawSize>1.2,1.2</DrawSize>
             </li>
@@ -265,6 +273,9 @@
             </li>
         </tools>
         <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Fire</element>
+            </li>
             <li Class="CombatExtended.GunDrawExtension">
                 <DrawSize>1.5,1.5</DrawSize>
             </li>
@@ -347,6 +358,10 @@
             </li>
         </tools>
         <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Frost</element>
+                <frozenDamageMultiplier>1.35</frozenDamageMultiplier>
+            </li>
             <li Class="CombatExtended.GunDrawExtension">
                 <DrawSize>1.4,1.4</DrawSize>
             </li>
@@ -443,6 +458,10 @@
             </li>
         </tools>
         <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Frost</element>
+                <buildupMultiplier>2</buildupMultiplier>
+            </li>
             <li Class="CombatExtended.GunDrawExtension">
                 <DrawSize>0.8,0.8</DrawSize>
             </li>
@@ -538,6 +557,10 @@
             </li>
         </tools>
         <modExtensions>
+            <li Class="PEMC.ElementalWeaponExtension">
+                <element>Frost</element>
+                <disarmChance>0.2</disarmChance>
+            </li>
             <li Class="CombatExtended.GunDrawExtension">
                 <DrawSize>0.9,0.9</DrawSize>
             </li>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
     <Operation Class="PatchOperationAddModExtension">
-        <xpath>Defs/ThingDef[defName="PEMC_FlameGreatSword" or defName="PEMC_FlameKatana" or defName="PEMC_FlameSpear" or defName="PEMC_FrostGreataxe" or defName="PEMC_FrostDagger" or defName="PEMC_FrostRapier"]</xpath>
+        <xpath>Defs/ThingDef[modExtensions/li[@Class="PEMC.ElementalWeaponExtension"] and not(modExtensions/li[@Class="PopupFramework.ShowPopupExtension"])]</xpath>
         <value>
             <li Class="PopupFramework.ShowPopupExtension">
                 <popupDef>PEMC_ThermalShock</popupDef>
