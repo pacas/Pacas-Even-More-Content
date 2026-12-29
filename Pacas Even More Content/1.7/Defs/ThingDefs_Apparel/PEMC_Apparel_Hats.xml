@@ -67,6 +67,7 @@
             <li>HeaddressCat</li>
         </thingCategories>
         <recipeMaker>
+            <requiredGiverWorkType>Tailoring</requiredGiverWorkType>
             <researchPrerequisite>Apparel_A1</researchPrerequisite>
         </recipeMaker>
     </ThingDef>
